@@ -20,10 +20,15 @@ export type Keyframe = { t: number } & Record<string, number>;
 export type Animation = {
   status: '未作成' | '作成済み';
   view?: 'front' | 'side';
+  /** 患者の姿勢（既定は立位）。背臥位は天井から見た図になる */
+  posture?: 'standing' | 'sitting' | 'supine';
   duration_ms?: number;
   keyframes: Keyframe[];
-  examiner?: { t: [number, number]; type: '固定' | '抵抗' | '牽引'; at: string }[];
+  /** 検者の手。dir は力の向き（up/down/anterior/posterior/medial/lateral/proximal/distal/ir/er/pronation/supination） */
+  examiner?: { t: [number, number]; type: '固定' | '抵抗' | '牽引'; at: string; dir?: string }[];
   highlight?: { t: [number, number]; at: string; label: string }[];
+  /** 図の下に出す一言（いま何をしているか） */
+  captions?: { t: [number, number]; text: string }[];
 };
 
 export type Test = {

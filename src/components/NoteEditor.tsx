@@ -65,7 +65,7 @@ export default function NoteEditor({ testId }: { testId: string }) {
           ? '保存できませんでした'
           : updatedAt
             ? `保存済み（${new Date(updatedAt).toLocaleString('ja-JP', { dateStyle: 'short', timeStyle: 'short' })}）`
-            : 'この端末にだけ保存されます';
+            : '入力すると自動で保存されます';
 
   return (
     <div className="note-editor">

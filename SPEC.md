@@ -58,12 +58,20 @@ type Finding = {
 type Animation = {
   status: "未作成" | "作成済み";
   view?: "front" | "side";
+  posture?: "standing" | "sitting" | "supine";   // 既定は立位。背臥位は天井から見た図
   duration_ms?: number;
-  keyframes: Keyframe[];          // { t: 0〜1, 関節名: 角度, ... }
-  examiner?: { t: [number, number]; type: "固定" | "抵抗" | "牽引"; at: string }[];
+  keyframes: Keyframe[];          // { t: 0〜1, 関節名: 角度, ... }。書かない関節は前の値を引き継ぐ
+  examiner?: { t: [number, number]; type: "固定" | "抵抗" | "牽引"; at: string; dir?: string }[];
   highlight?: { t: [number, number]; at: string; label: string }[];
+  captions?: { t: [number, number]; text: string }[];   // 図の下に出す一言
 };
 ```
+
+- 関節名と可動域は `src/anim/kinematics.ts` の `JOINT_LIMITS`（範囲外の値は丸める。`npm run validate` で警告）
+  - shoulder_flex（負は伸展）／shoulder_abd／shoulder_scaption（肩甲骨面）／shoulder_hadd（負は水平外転）／shoulder_ir（負は外旋）／elbow_flex／forearm_pron（負は回外、0＝中間位）／gh_drop（骨頭の下方へのずれ cm）
+  - 下肢・体幹の関節は、その部位を作るときに足す
+- `at`（目印）：scapula, acromion, subacromial, ac_joint, anterior_shoulder, posterior_shoulder, lateral_shoulder, humeral_head, bicipital_groove, glenohumeral, sulcus, humerus, elbow, forearm, wrist, hand, belly
+- `dir`（力の向き）：up, down, anterior, posterior, medial, lateral, proximal, distal, ir, er, pronation, supination
 
 - 病態一覧は `findings[].condition` から自動で集める。表記ゆれを防ぐため、`data/conditions.json` に病態名の正式名と別名の対応表を置く
   - 研究ごとに病態の定義が違うことがあるので、名前は統合しない。近い病態は `group`（例：腱板断裂）でまとめ、絞り込み・病態から探すではグループ単位でも選べるようにする

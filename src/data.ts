@@ -127,3 +127,65 @@ export function parseFilterKey(key: string): ConditionFilter | null {
   if (key.startsWith('c:')) return { kind: 'condition', name: key.slice(2) };
   return null;
 }
+
+// ---- 病態から探す ----
+
+/** 病態ページに並べる1件（検査×病態×研究） */
+export type ConditionEntry = { test: Test; finding: Finding; index: number; pick: string };
+
+export function entriesFor(filter: ConditionFilter): ConditionEntry[] {
+  return allTests.flatMap((test) =>
+    test.findings.flatMap((finding, index) =>
+      matchesFilter(finding.condition, filter) ? [{ test, finding, index, pick: `${test.id}#${index}` }] : [],
+    ),
+  );
+}
+
+export function entryByPick(pick: string): ConditionEntry | null {
+  const [id, i] = pick.split('#');
+  const test = testById.get(id);
+  const finding = test?.findings[Number(i)];
+  return test && finding ? { test, finding, index: Number(i), pick } : null;
+}
+
+/**
+ * 除外向き／確定向きの振り分け：感度 ≥ 特異度なら除外向き、それ以外は確定向き。
+ * 並びは一覧の「除外したい」「確定したい」と同じ。
+ */
+export function splitRuleOutIn(entries: ConditionEntry[]) {
+  const ruleOut = entries.filter((e) => (e.finding.sensitivity ?? -1) >= (e.finding.specificity ?? -1));
+  const ruleIn = entries.filter((e) => !ruleOut.includes(e));
+  ruleOut.sort((a, b) => compareFindings(a.finding, b.finding, 'rule_out'));
+  ruleIn.sort((a, b) => compareFindings(a.finding, b.finding, 'rule_in'));
+  return { ruleOut, ruleIn };
+}
+
+/** LR+ が2未満かつ LR− が0.5超：どちらの向きにも判断を動かしにくい */
+export function isWeak(f: Finding): boolean {
+  const lp = f.lr_positive ?? (f.specificity === 100 ? Infinity : 0);
+  const ln = f.lr_negative ?? 1;
+  return lp < 2 && ln > 0.5;
+}
+
+/** 病態のタイル（グループ → グループのない病態 → グループの中の病態）。データに出てくるものだけ */
+export type ConditionTile = { key: string; filter: ConditionFilter; label: string; sub: string; testCount: number };
+
+export function conditionTiles(): ConditionTile[] {
+  const present = new Set(allTests.flatMap((t) => t.findings.map((f) => f.condition)));
+  const tiles: ConditionTile[] = [];
+  const add = (filter: ConditionFilter, label: string, sub: string) => {
+    const testCount = new Set(entriesFor(filter).map((e) => e.test.id)).size;
+    if (testCount > 0) tiles.push({ key: filterKey(filter), filter, label, sub, testCount });
+  };
+  for (const g of conditions.groups) add({ kind: 'group', id: g.id }, g.name, 'まとめて');
+  for (const c of conditions.conditions) {
+    if (!present.has(c.name)) continue;
+    const g = c.group ? groupById.get(c.group) : undefined;
+    add({ kind: 'condition', name: c.name }, c.name, g ? g.name : '');
+  }
+  return tiles;
+}
+
+export function conditionTitle(filter: ConditionFilter): string {
+  return filter.kind === 'condition' ? filter.name : (groupById.get(filter.id)?.name ?? filter.id);
+}
