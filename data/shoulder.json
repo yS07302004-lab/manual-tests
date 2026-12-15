@@ -1,0 +1,734 @@
+{
+  "version": "0.1-draft",
+  "region": "肩",
+  "created": "2026-12-15",
+  "tests": [
+    {
+      "id": "neer",
+      "name_ja": "ニアーテスト",
+      "name_en": "Neer test",
+      "method": [
+        "検者は患者の肩甲骨を上から押さえて固定する",
+        "患者の上肢を内旋位（母指を下）にする",
+        "肩甲骨面で上肢を他動的に最大挙上する"
+      ],
+      "positive": "挙上の終盤で肩前上方に痛みが出る",
+      "findings": [
+        {
+          "condition": "肩峰下インピンジメント",
+          "sensitivity": 72,
+          "specificity": 60,
+          "lr_positive": 1.79,
+          "lr_negative": 0.47,
+          "lr_calculated": false,
+          "evidence_level": "メタ分析",
+          "source": "Hegedus EJ et al. Br J Sports Med 2012;46(14):964-978（SR・メタ分析）",
+          "reference_standard": "複数（手術・画像・注射など）",
+          "study_design": "メタ分析7研究 n=946",
+          "note": "",
+          "verified": true
+        }
+      ],
+      "combo": "",
+      "note": "",
+      "region": "肩",
+      "animation": {
+        "status": "未作成",
+        "keyframes": []
+      },
+      "my_notes": ""
+    },
+    {
+      "id": "hawkins",
+      "name_ja": "ホーキンス・ケネディテスト",
+      "name_en": "Hawkins-Kennedy test",
+      "method": [
+        "肩関節90°屈曲・肘90°屈曲にする",
+        "検者が前腕を持ち、肩を他動的に内旋させる"
+      ],
+      "positive": "内旋時に肩前上方〜外側に痛みが出る",
+      "findings": [
+        {
+          "condition": "肩峰下インピンジメント",
+          "sensitivity": 80,
+          "specificity": 56,
+          "lr_positive": 1.84,
+          "lr_negative": 0.35,
+          "lr_calculated": false,
+          "evidence_level": "メタ分析",
+          "source": "Hegedus EJ et al. Br J Sports Med 2012;46(14):964-978（SR・メタ分析）",
+          "reference_standard": "複数",
+          "study_design": "メタ分析7研究 n=944",
+          "note": "",
+          "verified": true
+        }
+      ],
+      "combo": "",
+      "note": "",
+      "region": "肩",
+      "animation": {
+        "status": "未作成",
+        "keyframes": []
+      },
+      "my_notes": ""
+    },
+    {
+      "id": "painful_arc",
+      "name_ja": "有痛弧徴候",
+      "name_en": "Painful arc sign",
+      "method": [
+        "患者に肩甲骨面で上肢を自動で最大まで外転させる",
+        "同じ軌道でゆっくり下ろさせる"
+      ],
+      "positive": "外転60〜120°付近で痛みが出て、それ以上の角度で軽くなる",
+      "findings": [
+        {
+          "condition": "肩峰下インピンジメント",
+          "sensitivity": 53,
+          "specificity": 76,
+          "lr_positive": 2.25,
+          "lr_negative": 0.62,
+          "lr_calculated": false,
+          "evidence_level": "メタ分析",
+          "source": "Hegedus EJ et al. Br J Sports Med 2012;46(14):964-978（SR・メタ分析）",
+          "reference_standard": "複数",
+          "study_design": "メタ分析4研究 n=756",
+          "note": "",
+          "verified": true
+        },
+        {
+          "condition": "腱板全層断裂",
+          "sensitivity": 75.8,
+          "specificity": 61.8,
+          "lr_positive": 1.98,
+          "lr_negative": 0.39,
+          "lr_calculated": true,
+          "evidence_level": "単一研究",
+          "source": "Park HB et al. J Bone Joint Surg Am 2005;87(7):1446-1455",
+          "reference_standard": "関節鏡",
+          "study_design": "前向き研究 n=552",
+          "note": "",
+          "verified": true
+        }
+      ],
+      "combo": "Park 2005：Hawkins＋有痛弧＋棘下筋テストの3つ陽性でインピンジメントの検査後確率が最も高い（95%）。有痛弧＋ドロップアーム＋棘下筋テストの3つ陽性で腱板全層断裂の検査後確率91%。",
+      "note": "",
+      "region": "肩",
+      "animation": {
+        "status": "未作成",
+        "keyframes": []
+      },
+      "my_notes": ""
+    },
+    {
+      "id": "drop_arm",
+      "name_ja": "ドロップアームサイン",
+      "name_en": "Drop arm sign",
+      "method": [
+        "検者が患者の上肢を外転90°以上まで挙上させる（または患者が自動挙上）",
+        "患者にゆっくり下ろすよう指示する"
+      ],
+      "positive": "途中（多くは90°付近）でコントロールできず腕が落ちる、または強い痛みが出る",
+      "findings": [
+        {
+          "condition": "腱板全層断裂",
+          "sensitivity": 34.9,
+          "specificity": 87.5,
+          "lr_positive": 2.79,
+          "lr_negative": 0.74,
+          "lr_calculated": true,
+          "evidence_level": "単一研究",
+          "source": "Park HB et al. J Bone Joint Surg Am 2005;87(7):1446-1455",
+          "reference_standard": "関節鏡",
+          "study_design": "前向き研究 n=552",
+          "note": "",
+          "verified": true
+        }
+      ],
+      "combo": "有痛弧・棘下筋テストと組み合わせる（Park 2005）",
+      "note": "",
+      "region": "肩",
+      "animation": {
+        "status": "未作成",
+        "keyframes": []
+      },
+      "my_notes": ""
+    },
+    {
+      "id": "empty_can",
+      "name_ja": "エンプティカンテスト（Jobeテスト）",
+      "name_en": "Empty can test",
+      "method": [
+        "肩甲骨面で肩90°外転・最大内旋（母指を下）にする",
+        "検者が前腕遠位に下向きの抵抗をかけ、患者に保持させる"
+      ],
+      "positive": "痛み、または健側と比べた筋力低下（棘上筋）",
+      "findings": [
+        {
+          "condition": "腱板断裂（棘上筋・部分断裂と全層断裂を含む）",
+          "sensitivity": 88,
+          "specificity": 62,
+          "lr_positive": 2.3,
+          "lr_negative": 0.19,
+          "lr_calculated": false,
+          "evidence_level": "単一研究",
+          "source": "Jain NB et al. Am J Phys Med Rehabil 2017;96(3):176-183（ROWコホート研究）",
+          "reference_standard": "MRI（盲検読影）＋臨床医の診断",
+          "study_design": "前向きコホート n=187（断裂69・非断裂118）",
+          "note": "精査で修正：出典はPM R 2017のSRではなくAm J Phys Med Rehabil 2017のコホート研究（PMC5218987）。統合値ではなく単一研究の値。対象は部分断裂を含む腱板断裂。LR+2.30は論文記載値と一致。LR−は論文に記載なし、計算値。",
+          "verified": true
+        }
+      ],
+      "note": "『痛み』と『筋力低下』のどちらを陽性とするかで数値が大きく変わる",
+      "combo": "",
+      "region": "肩",
+      "animation": {
+        "status": "未作成",
+        "keyframes": []
+      },
+      "my_notes": ""
+    },
+    {
+      "id": "full_can",
+      "name_ja": "フルカンテスト",
+      "name_en": "Full can test",
+      "method": [
+        "肩甲骨面で肩90°外転・45°外旋（母指を上）にする",
+        "検者が前腕遠位に下向きの抵抗をかける"
+      ],
+      "positive": "痛み、または健側と比べた筋力低下",
+      "findings": [
+        {
+          "condition": "腱板断裂（棘上筋・部分断裂と全層断裂を含む）",
+          "sensitivity": 70,
+          "specificity": 81,
+          "lr_positive": 3.75,
+          "lr_negative": 0.37,
+          "lr_calculated": false,
+          "evidence_level": "単一研究",
+          "source": "Jain NB et al. Am J Phys Med Rehabil 2017;96(3):176-183（ROWコホート研究）",
+          "reference_standard": "MRI（盲検読影）＋臨床医の診断",
+          "study_design": "前向きコホート n=187（断裂69・非断裂118）",
+          "note": "精査で修正：出典はPM R 2017のSRではなくAm J Phys Med Rehabil 2017のコホート研究（PMC5218987）。統合値ではなく単一研究の値。対象は部分断裂を含む腱板断裂。LR+は論文記載値3.75に変更（計算値3.68）。LR−は論文に記載なし、計算値。",
+          "verified": true
+        }
+      ],
+      "note": "エンプティカンより痛みが出にくく、筋力の判定をしやすいとされる",
+      "combo": "",
+      "region": "肩",
+      "animation": {
+        "status": "未作成",
+        "keyframes": []
+      },
+      "my_notes": ""
+    },
+    {
+      "id": "erls",
+      "name_ja": "外旋ラグサイン",
+      "name_en": "External rotation lag sign",
+      "method": [
+        "座位で肘90°屈曲、肩を肩甲骨面で約20°挙上させる",
+        "検者が最大外旋から約5°戻した位置まで他動的に外旋させる",
+        "肘は支えたまま手首を離し、その位置を保持させる"
+      ],
+      "positive": "保持できず内旋方向に戻る（ラグ5°以上）",
+      "findings": [
+        {
+          "condition": "棘上筋腱全層断裂",
+          "sensitivity": 56,
+          "specificity": 98,
+          "lr_positive": 28.0,
+          "lr_negative": 0.45,
+          "lr_calculated": true,
+          "evidence_level": "単一研究",
+          "source": "Castoldi F, Blonna D, Hertel R. J Shoulder Elbow Surg 2009;18(4):529-534",
+          "reference_standard": "関節鏡または観血的手術",
+          "study_design": "前向きコホート 401例406肩",
+          "note": "",
+          "verified": true
+        },
+        {
+          "condition": "棘上筋＋棘下筋の全層断裂",
+          "sensitivity": 97,
+          "specificity": 93,
+          "lr_positive": 13.86,
+          "lr_negative": 0.03,
+          "lr_calculated": true,
+          "evidence_level": "単一研究",
+          "source": "Castoldi F, Blonna D, Hertel R. J Shoulder Elbow Surg 2009;18(4):529-534",
+          "reference_standard": "関節鏡または観血的手術",
+          "study_design": "前向きコホート 401例406肩",
+          "note": "精査で修正：対象は「棘下筋単独」ではなく棘上筋と棘下筋にまたがる全層断裂（二次文献PMC6044121で確認。抄録には数値なし）。",
+          "verified": true
+        }
+      ],
+      "note": "原法はHertel 1996",
+      "combo": "",
+      "region": "肩",
+      "animation": {
+        "status": "未作成",
+        "keyframes": []
+      },
+      "my_notes": ""
+    },
+    {
+      "id": "lift_off",
+      "name_ja": "リフトオフテスト",
+      "name_en": "Lift-off test",
+      "method": [
+        "患者の手背を腰部（中位腰椎あたり）に当てる",
+        "手背を腰から後方へ離すよう指示する"
+      ],
+      "positive": "手を腰から離せない、または離した位置を保持できない",
+      "findings": [
+        {
+          "condition": "肩甲下筋腱断裂",
+          "sensitivity": 17.6,
+          "specificity": 100,
+          "lr_positive": null,
+          "lr_negative": 0.82,
+          "lr_calculated": true,
+          "evidence_level": "単一研究",
+          "source": "Barth JR, Burkhart SS, De Beer JF. Arthroscopy 2006;22(10):1076-1084",
+          "reference_standard": "関節鏡",
+          "study_design": "前向き診断研究（Level I）連続68例",
+          "note": "",
+          "verified": true
+        }
+      ],
+      "note": "肩の内旋可動域が狭いと実施できない",
+      "combo": "",
+      "region": "肩",
+      "animation": {
+        "status": "未作成",
+        "keyframes": []
+      },
+      "my_notes": ""
+    },
+    {
+      "id": "belly_press",
+      "name_ja": "ベリープレステスト",
+      "name_en": "Belly press test",
+      "method": [
+        "患者の手掌を腹部に当てる",
+        "肘を前方に出したまま、腹部を強く押させる"
+      ],
+      "positive": "肘が後方に下がる、または手関節が屈曲して代償する",
+      "findings": [
+        {
+          "condition": "肩甲下筋腱断裂",
+          "sensitivity": 40,
+          "specificity": 97.9,
+          "lr_positive": 19.05,
+          "lr_negative": 0.61,
+          "lr_calculated": true,
+          "evidence_level": "単一研究",
+          "source": "Barth JR, Burkhart SS, De Beer JF. Arthroscopy 2006;22(10):1076-1084",
+          "reference_standard": "関節鏡",
+          "study_design": "前向き診断研究（Level I）連続68例",
+          "note": "",
+          "verified": true
+        }
+      ],
+      "combo": "",
+      "note": "",
+      "region": "肩",
+      "animation": {
+        "status": "未作成",
+        "keyframes": []
+      },
+      "my_notes": ""
+    },
+    {
+      "id": "bear_hug",
+      "name_ja": "ベアハグテスト",
+      "name_en": "Bear hug test",
+      "method": [
+        "患側の手掌を反対側の肩に置く（肘は前方）",
+        "検者が手を肩から引き離す方向（外旋方向）に力を加え、患者に保持させる"
+      ],
+      "positive": "手が肩から離れる、または健側と比べて明らかに弱い",
+      "findings": [
+        {
+          "condition": "肩甲下筋腱断裂",
+          "sensitivity": 60,
+          "specificity": 91.7,
+          "lr_positive": 7.23,
+          "lr_negative": 0.44,
+          "lr_calculated": true,
+          "evidence_level": "単一研究",
+          "source": "Barth JR, Burkhart SS, De Beer JF. Arthroscopy 2006;22(10):1076-1084",
+          "reference_standard": "関節鏡",
+          "study_design": "前向き診断研究（Level I）連続68例",
+          "note": "",
+          "verified": true
+        }
+      ],
+      "combo": "肩甲下筋テストは特異度が高く感度が低い。ベアハグ＋ベリープレスを併用すると見逃しを減らしやすい",
+      "note": "",
+      "region": "肩",
+      "animation": {
+        "status": "未作成",
+        "keyframes": []
+      },
+      "my_notes": ""
+    },
+    {
+      "id": "speed",
+      "name_ja": "スピードテスト",
+      "name_en": "Speed test",
+      "method": [
+        "肘伸展・前腕回外位で肩を約90°屈曲させる",
+        "検者が前腕に下向きの抵抗をかける"
+      ],
+      "positive": "結節間溝付近に痛みが出る",
+      "findings": [
+        {
+          "condition": "上腕二頭筋長頭腱の病変",
+          "sensitivity": 54,
+          "specificity": 81,
+          "lr_positive": 2.84,
+          "lr_negative": 0.57,
+          "lr_calculated": true,
+          "evidence_level": "単一研究",
+          "source": "Kibler WB et al. Am J Sports Med 2009;37(9):1840-1847",
+          "reference_standard": "関節鏡",
+          "study_design": "コホート研究 325例中手術101例で照合",
+          "note": "特異度は抄録で、感度は二次文献（PMC6044121）で確認。",
+          "verified": true
+        },
+        {
+          "condition": "SLAP損傷",
+          "sensitivity": 20,
+          "specificity": 78,
+          "lr_positive": 0.9,
+          "lr_negative": 1.03,
+          "lr_calculated": false,
+          "evidence_level": "メタ分析",
+          "source": "Hegedus EJ et al. Br J Sports Med 2012;46(14):964-978（SR・メタ分析）",
+          "reference_standard": "関節鏡",
+          "study_design": "メタ分析4研究 n=327",
+          "note": "",
+          "verified": true
+        }
+      ],
+      "note": "SLAP損傷の判定にはほぼ役に立たない（LR+≒1）",
+      "combo": "",
+      "region": "肩",
+      "animation": {
+        "status": "未作成",
+        "keyframes": []
+      },
+      "my_notes": ""
+    },
+    {
+      "id": "yergason",
+      "name_ja": "ヤーガソンテスト",
+      "name_en": "Yergason test",
+      "method": [
+        "肘90°屈曲・前腕回内位、上腕は体幹につける",
+        "患者に前腕を回外させ、検者が抵抗をかける"
+      ],
+      "positive": "結節間溝付近の痛み、または長頭腱が溝から外れる感じ",
+      "findings": [
+        {
+          "condition": "上腕二頭筋長頭腱の病変",
+          "sensitivity": 41,
+          "specificity": 79,
+          "lr_positive": 1.95,
+          "lr_negative": 0.75,
+          "lr_calculated": true,
+          "evidence_level": "単一研究",
+          "source": "Kibler WB et al. Am J Sports Med 2009;37(9):1840-1847",
+          "reference_standard": "関節鏡",
+          "study_design": "コホート研究 325例中手術101例で照合",
+          "note": "特異度は抄録で、感度は二次文献（PMC6044121）で確認。",
+          "verified": true
+        },
+        {
+          "condition": "SLAP損傷",
+          "sensitivity": 12.4,
+          "specificity": 95.3,
+          "lr_positive": 2.49,
+          "lr_negative": 0.91,
+          "lr_calculated": false,
+          "evidence_level": "メタ分析",
+          "source": "Hegedus EJ et al. Br J Sports Med 2012;46(14):964-978（SR・メタ分析）",
+          "reference_standard": "関節鏡",
+          "study_design": "メタ分析3研究 n=246",
+          "note": "",
+          "verified": true
+        }
+      ],
+      "combo": "",
+      "note": "",
+      "region": "肩",
+      "animation": {
+        "status": "未作成",
+        "keyframes": []
+      },
+      "my_notes": ""
+    },
+    {
+      "id": "obrien",
+      "name_ja": "オブライエンテスト（アクティブコンプレッションテスト）",
+      "name_en": "O'Brien test",
+      "method": [
+        "肩90°屈曲・10〜15°水平内転・最大内旋（母指を下）にする",
+        "検者が前腕に下向きの抵抗をかける",
+        "次に最大外旋（手掌を上）で同じ抵抗をかける"
+      ],
+      "positive": "内旋位で痛みが出て、外旋位で痛みが軽くなる。痛みが深部ならSLAP、肩鎖関節上ならAC関節を疑う",
+      "findings": [
+        {
+          "condition": "SLAP損傷",
+          "sensitivity": 67,
+          "specificity": 37,
+          "lr_positive": 1.06,
+          "lr_negative": 0.89,
+          "lr_calculated": false,
+          "evidence_level": "メタ分析",
+          "source": "Hegedus EJ et al. Br J Sports Med 2012;46(14):964-978（SR・メタ分析）",
+          "reference_standard": "関節鏡",
+          "study_design": "メタ分析6研究 n=782（原著O'Brien 1998は外れ値として除外）",
+          "note": "",
+          "verified": true
+        },
+        {
+          "condition": "肩鎖関節の病変",
+          "sensitivity": 41,
+          "specificity": 95,
+          "lr_positive": 8.2,
+          "lr_negative": 0.62,
+          "lr_calculated": true,
+          "evidence_level": "単一研究",
+          "source": "Chronopoulos E et al. Am J Sports Med 2004;32(3):655-661",
+          "reference_standard": "遠位鎖骨切除例",
+          "study_design": "後ろ向き症例対照研究（AC関節単独病変で遠位鎖骨切除35例）",
+          "note": "",
+          "verified": true
+        }
+      ],
+      "note": "原著（O'Brien 1998）は非常に高い数値を報告しているが、その後の研究では再現されていない",
+      "combo": "",
+      "region": "肩",
+      "animation": {
+        "status": "未作成",
+        "keyframes": []
+      },
+      "my_notes": ""
+    },
+    {
+      "id": "crank",
+      "name_ja": "クランクテスト",
+      "name_en": "Crank test",
+      "method": [
+        "肩甲骨面で肩160°挙上させる",
+        "上腕骨長軸方向に圧をかけながら、内旋・外旋させる"
+      ],
+      "positive": "痛み、クリック、引っかかり感（症状の再現）",
+      "findings": [
+        {
+          "condition": "SLAP損傷",
+          "sensitivity": 34,
+          "specificity": 75,
+          "lr_positive": 1.36,
+          "lr_negative": 0.88,
+          "lr_calculated": false,
+          "evidence_level": "メタ分析",
+          "source": "Hegedus EJ et al. Br J Sports Med 2012;46(14):964-978（SR・メタ分析）",
+          "reference_standard": "関節鏡",
+          "study_design": "メタ分析4研究 n=282",
+          "note": "",
+          "verified": true
+        }
+      ],
+      "combo": "",
+      "note": "",
+      "region": "肩",
+      "animation": {
+        "status": "未作成",
+        "keyframes": []
+      },
+      "my_notes": ""
+    },
+    {
+      "id": "apprehension",
+      "name_ja": "前方アプリヘンションテスト",
+      "name_en": "Anterior apprehension test",
+      "method": [
+        "背臥位で肩90°外転・肘90°屈曲にする",
+        "肩をゆっくり他動的に外旋させていく"
+      ],
+      "positive": "脱臼しそうな不安感（アプリヘンション）が出る。痛みのみでは陽性としない方が精度が高い",
+      "findings": [
+        {
+          "condition": "外傷性肩関節前方不安定症",
+          "sensitivity": 65.6,
+          "specificity": 95.4,
+          "lr_positive": 17.21,
+          "lr_negative": 0.39,
+          "lr_calculated": false,
+          "evidence_level": "メタ分析",
+          "source": "Hegedus EJ et al. Br J Sports Med 2012;46(14):964-978（SR・メタ分析）",
+          "reference_standard": "関節鏡など",
+          "study_design": "メタ分析2研究 n=409",
+          "note": "",
+          "verified": true
+        },
+        {
+          "condition": "外傷性肩関節前方不安定症",
+          "sensitivity": 72,
+          "specificity": 96,
+          "lr_positive": 20.2,
+          "lr_negative": 0.29,
+          "lr_calculated": false,
+          "evidence_level": "単一研究",
+          "source": "Farber AJ et al. J Bone Joint Surg Am 2006;88(7):1467-1474",
+          "reference_standard": "関節鏡",
+          "study_design": "診断精度研究 n=363（外傷性前方不安定症46例・対照317例、関節鏡で確認）",
+          "note": "陽性基準＝不安感。痛みを基準にすると精度は下がる 精査で修正：LR+は論文記載値（計算値とわずかに異なる）。LR−は計算値。研究デザインの「前向き」は抄録で確認できず表現を変更。",
+          "verified": true
+        }
+      ],
+      "combo": "アプリヘンション→リロケーション→サプライズの順で連続して行う",
+      "note": "",
+      "region": "肩",
+      "animation": {
+        "status": "未作成",
+        "keyframes": []
+      },
+      "my_notes": ""
+    },
+    {
+      "id": "relocation",
+      "name_ja": "リロケーションテスト",
+      "name_en": "Relocation test",
+      "method": [
+        "アプリヘンションテストで不安感が出た肢位を保つ",
+        "上腕骨頭を前方から後方へ押さえる"
+      ],
+      "positive": "押さえると不安感が消える（または軽くなる）",
+      "findings": [
+        {
+          "condition": "外傷性肩関節前方不安定症",
+          "sensitivity": 64.6,
+          "specificity": 90.2,
+          "lr_positive": 5.48,
+          "lr_negative": 0.55,
+          "lr_calculated": false,
+          "evidence_level": "メタ分析",
+          "source": "Hegedus EJ et al. Br J Sports Med 2012;46(14):964-978（SR・メタ分析）",
+          "reference_standard": "関節鏡など",
+          "study_design": "メタ分析3研究 n=509",
+          "note": "",
+          "verified": true
+        },
+        {
+          "condition": "外傷性肩関節前方不安定症",
+          "sensitivity": 81,
+          "specificity": 92,
+          "lr_positive": 10.4,
+          "lr_negative": 0.21,
+          "lr_calculated": false,
+          "evidence_level": "単一研究",
+          "source": "Farber AJ et al. J Bone Joint Surg Am 2006;88(7):1467-1474",
+          "reference_standard": "関節鏡",
+          "study_design": "診断精度研究 n=363（外傷性前方不安定症46例・対照317例、関節鏡で確認）",
+          "note": "陽性基準＝不安感の消失 精査で修正：LR+は論文記載値（計算値とわずかに異なる）。LR−は計算値。研究デザインの「前向き」は抄録で確認できず表現を変更。",
+          "verified": true
+        }
+      ],
+      "combo": "",
+      "note": "",
+      "region": "肩",
+      "animation": {
+        "status": "未作成",
+        "keyframes": []
+      },
+      "my_notes": ""
+    },
+    {
+      "id": "sulcus",
+      "name_ja": "サルカスサイン",
+      "name_en": "Sulcus sign",
+      "method": [
+        "座位または立位で上肢を体側に下垂させ、力を抜かせる",
+        "検者が肘付近を持ち、下方へ牽引する"
+      ],
+      "positive": "肩峰の下に溝（くぼみ）ができる",
+      "findings": [
+        {
+          "condition": "下方不安定性（多方向不安定症）",
+          "sensitivity": 72,
+          "specificity": 85,
+          "lr_positive": 4.8,
+          "lr_negative": 0.33,
+          "lr_calculated": true,
+          "evidence_level": "二次情報",
+          "source": "Tzannes A, Murrell GA. Sports Med 2002;32(7):447-457（総説）。元データは著者らの未発表データ（Tzannes 1999学位論文、Walton・Tzannes・Murrell 2001 ORS学会抄録）",
+          "reference_standard": "不明",
+          "study_design": "1cm以上を陽性とした場合",
+          "note": "精査で修正：原著論文は存在せず、総説の表Iに掲載された著者らの未発表データが元。査読付き原著ではないため参考値として扱う。",
+          "verified": true
+        },
+        {
+          "condition": "下方不安定性（多方向不安定症）",
+          "sensitivity": 28,
+          "specificity": 97,
+          "lr_positive": 9.33,
+          "lr_negative": 0.74,
+          "lr_calculated": true,
+          "evidence_level": "二次情報",
+          "source": "Tzannes A, Murrell GA. Sports Med 2002;32(7):447-457（総説）。元データは著者らの未発表データ（Tzannes 1999学位論文、Walton・Tzannes・Murrell 2001 ORS学会抄録）",
+          "reference_standard": "不明",
+          "study_design": "2cm以上を陽性とした場合",
+          "note": "精査で修正：原著論文は存在せず、総説の表Iに掲載された著者らの未発表データが元。査読付き原著ではないため参考値として扱う。",
+          "verified": true
+        }
+      ],
+      "note": "両側で陽性の場合は全身弛緩性の可能性。健側との比較が重要",
+      "combo": "",
+      "region": "肩",
+      "animation": {
+        "status": "未作成",
+        "keyframes": []
+      },
+      "my_notes": ""
+    },
+    {
+      "id": "cross_body",
+      "name_ja": "水平内転テスト（クロスボディアダクション）",
+      "name_en": "Cross-body adduction test",
+      "method": [
+        "肩を90°屈曲させる",
+        "検者が上肢を他動的に最大まで水平内転させる"
+      ],
+      "positive": "肩鎖関節部に痛みが出る",
+      "findings": [
+        {
+          "condition": "肩鎖関節の病変",
+          "sensitivity": 77,
+          "specificity": 79,
+          "lr_positive": 3.67,
+          "lr_negative": 0.29,
+          "lr_calculated": false,
+          "evidence_level": "単一研究",
+          "source": "Chronopoulos E et al. Am J Sports Med 2004;32(3):655-661",
+          "reference_standard": "遠位鎖骨切除例",
+          "study_design": "後ろ向き症例対照研究（AC関節単独病変で遠位鎖骨切除35例）",
+          "note": "特異度79%はSR（BMC Musculoskelet Disord 2013;14:156）の表で確認。抄録では79%は正確度として記載。",
+          "verified": true
+        }
+      ],
+      "combo": "オブライエン（特異度が高い）と組み合わせる",
+      "note": "",
+      "region": "肩",
+      "animation": {
+        "status": "未作成",
+        "keyframes": []
+      },
+      "my_notes": ""
+    }
+  ]
+}

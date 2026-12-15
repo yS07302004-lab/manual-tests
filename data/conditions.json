@@ -1,0 +1,116 @@
+{
+  "_comment": "病態名の正式名と別名の対応表。findings[].condition は conditions[].name のどれかと完全に一致させる。group は親グループ（病態から探す・絞り込みでまとめて扱う単位）。研究ごとの病態の定義の違いを消さないため、名前は統合せずグループでまとめる。",
+  "groups": [
+    {
+      "id": "rotator_cuff_tear",
+      "name": "腱板断裂",
+      "aliases": [
+        "腱板損傷",
+        "rotator cuff tear",
+        "RCT"
+      ]
+    }
+  ],
+  "conditions": [
+    {
+      "name": "肩峰下インピンジメント",
+      "group": null,
+      "aliases": [
+        "インピンジメント症候群",
+        "肩峰下インピンジメント症候群",
+        "subacromial impingement",
+        "SIS"
+      ]
+    },
+    {
+      "name": "腱板全層断裂",
+      "group": "rotator_cuff_tear",
+      "aliases": [
+        "full-thickness rotator cuff tear",
+        "FTRCT"
+      ]
+    },
+    {
+      "name": "腱板断裂（棘上筋・部分断裂と全層断裂を含む）",
+      "group": "rotator_cuff_tear",
+      "aliases": [
+        "棘上筋腱断裂",
+        "腱板部分断裂",
+        "partial-thickness tear",
+        "supraspinatus tear"
+      ]
+    },
+    {
+      "name": "棘上筋腱全層断裂",
+      "group": "rotator_cuff_tear",
+      "aliases": [
+        "supraspinatus full-thickness tear"
+      ]
+    },
+    {
+      "name": "棘上筋＋棘下筋の全層断裂",
+      "group": "rotator_cuff_tear",
+      "aliases": [
+        "棘下筋腱断裂",
+        "広範囲腱板断裂",
+        "infraspinatus tear"
+      ]
+    },
+    {
+      "name": "肩甲下筋腱断裂",
+      "group": "rotator_cuff_tear",
+      "aliases": [
+        "subscapularis tear"
+      ]
+    },
+    {
+      "name": "上腕二頭筋長頭腱の病変",
+      "group": null,
+      "aliases": [
+        "上腕二頭筋長頭腱炎",
+        "LHB",
+        "biceps tendinopathy",
+        "long head of biceps"
+      ]
+    },
+    {
+      "name": "SLAP損傷",
+      "group": null,
+      "aliases": [
+        "上方関節唇損傷",
+        "関節唇損傷",
+        "SLAP lesion",
+        "superior labrum"
+      ]
+    },
+    {
+      "name": "肩鎖関節の病変",
+      "group": null,
+      "aliases": [
+        "肩鎖関節",
+        "AC関節",
+        "acromioclavicular",
+        "ACJ"
+      ]
+    },
+    {
+      "name": "外傷性肩関節前方不安定症",
+      "group": null,
+      "aliases": [
+        "反復性肩関節前方脱臼",
+        "前方脱臼",
+        "anterior instability"
+      ]
+    },
+    {
+      "name": "下方不安定性（多方向不安定症）",
+      "group": null,
+      "aliases": [
+        "多方向不安定症",
+        "MDI",
+        "inferior instability",
+        "動揺肩"
+      ]
+    }
+  ]
+}
